@@ -1,0 +1,10 @@
+schema: ivd-identity-card-registry-v1
+entries:
+  - metadata_id: <stable-identity-card-id>
+    metadata_type: identity_card
+    status: draft
+    platform: <platform-name>
+    subproject: <subproject-name>
+    machine_file: <relative-path-to-machine-yaml>
+    human_file: <relative-path-to-human-review-markdown>
+    sha256: null

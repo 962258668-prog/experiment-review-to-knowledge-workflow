@@ -1,0 +1,19 @@
+schema: ivd-experiment-knowledge-workflow-config-v1
+paths:
+  identity_card_registry: <local-path>
+  obsidian_vault_root: <local-path>
+  raw_source_template: <local-path>
+  handoff_template: <local-path>
+  knowledge_card_templates: <local-path>
+  terminology_library: <local-path>
+  terminology_maintenance_log: <local-path>
+  workflow_output_dir: <local-path>
+integrations:
+  tencent_docs_skill_dir: <local-path-or-null>
+  obsidian_application: <application-name-and-version>
+  obsidian_agent: <application-name-version-or-null>
+review:
+  require_identity_card_status: approved
+  require_user_approval_before_asset_generation: true
+  require_separate_handoff_and_card_approval: true
+  require_explicit_publish_scope: true

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*token*
+*cookie*
+auth.json
+mcporter.json

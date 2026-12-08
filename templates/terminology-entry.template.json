@@ -1,0 +1,24 @@
+{
+  "tag": {
+    "tag_id": "TAG-EXAMPLE-0001",
+    "canonical": "<canonical-tag-without-spaces>",
+    "label_zh": "<readable-label>",
+    "category": "<approved-category>",
+    "synonyms": [],
+    "allowed_document_types": ["OBS", "ISS", "FND", "RULE", "REF", "HND"],
+    "status": "candidate",
+    "count": 0,
+    "source_paths": []
+  },
+  "keyword": {
+    "keyword_id": "KEYWORD-EXAMPLE-0001",
+    "canonical": "<specific-search-term>",
+    "label_zh": "<readable-label>",
+    "category": "<approved-category>",
+    "synonyms": [],
+    "allowed_document_types": ["OBS", "ISS", "FND", "RULE", "REF", "HND"],
+    "status": "candidate",
+    "count": 0,
+    "source_paths": []
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema": "ivd-terminology-governance-library-v1",
+  "status": "template",
+  "categories": [
+    "A 研发领域",
+    "B 检测对象",
+    "C 样本与基质",
+    "D 检测平台",
+    "E 扩增与分子方法",
+    "F 免疫层析与信号标记体系",
+    "I 试剂与材料",
+    "J 性能评价",
+    "K 实验设计与质量控制",
+    "L 异常与问题",
+    "M 证据与知识资产",
+    "N 项目决策与商业判断",
+    "O 工艺制造与转化",
+    "P 监管注册与质量体系"
+  ],
+  "metadata_scope": {
+    "exempt": [
+      "RAW",
+      "TEMPLATE",
+      "UNKNOWN"
+    ],
+    "required": [
+      "ACT",
+      "CHG",
+      "DEC",
+      "DERIVED",
+      "FND",
+      "HND",
+      "ISS",
+      "JR",
+      "OBS",
+      "REF",
+      "RM",
+      "RULE",
+      "SRC",
+      "STG",
+      "DIR"
+    ]
+  },
+  "tag_rules": [
+    "标签用于稳定分类、聚类和筛选",
+    "复合方法、平台和材料词拆成可复用原子标签",
+    "类型、状态、编号、读出名称和泛化动作不作为标签",
+    "具体编号和参数优先作为关键词",
+    "历史词仅用于兼容检索，新生成资料只使用规范词",
+    "标签规范机器值不得含任何空白字符；多词标签使用词库批准的连字符形式",
+    "带空格的可读名称保留在label_zh、synonyms或keywords中；keywords允许保留自然空格",
+    "历史空格标签须区分稳定术语与误入标签的参数、编号或长句；后者退役为仅关键词检索，不机械转成长标签"
+  ],
+  "keyword_rules": [
+    "关键词用于具体对象、材料、编号、参数、异常表现、方法角色和细粒度检索",
+    "统一大小写、单位、连字符和错字",
+    "关键词可与标签并存，但不得用资料类型、状态、日期或稳定ID充数",
+    "现有关键词按用户整体授权重整；未来新词先进入候选并人工批准"
+  ],
+  "candidate_workflow": {
+    "allowed_statuses": [
+      "candidate",
+      "approved",
+      "deprecated",
+      "merged",
+      "rejected"
+    ],
+    "automatic_creation": "candidate_only",
+    "approval_gate": "project_owner_conversation_confirmation",
+    "new_content_policy": "approved_terms_only",
+    "historical_compatibility": "synonyms_and_deprecated_terms_remain_searchable"
+  },
+  "compatibility_groups": [],
+  "source_artifacts": [],
+  "tags": [],
+  "keywords": []
+}

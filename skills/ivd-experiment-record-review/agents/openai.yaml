@@ -1,0 +1,4 @@
+interface:
+  display_name: "IVD 实验记录审阅与交付"
+  short_description: "先审阅并确认实验记录，再按确认生成交付包"
+  default_prompt: "Use $ivd-experiment-record-review to fully review this IVD experiment record first. Do not generate HND or knowledge cards until I explicitly confirm the review draft."

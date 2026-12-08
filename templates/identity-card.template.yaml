@@ -1,0 +1,12 @@
+metadata_type: identity_card
+identity_card_id: <stable-identity-card-id>
+identity_card_version: "0.1"
+status: draft
+department_path: <organization-path>
+team: <team-name>
+platform: <platform-name>
+subproject: <subproject-name>
+owner: <responsible-person>
+approved_by: null
+approved_at: null
+scope_description: <approved-project-scope>

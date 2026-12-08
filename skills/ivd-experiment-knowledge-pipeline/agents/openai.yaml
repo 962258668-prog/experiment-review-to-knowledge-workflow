@@ -1,0 +1,4 @@
+interface:
+  display_name: "IVD 实验知识资产流程"
+  short_description: "以两道审核闸口串联实验审阅、资产生成与发布交接"
+  default_prompt: "Use $ivd-experiment-knowledge-pipeline with review_only as the default. Generate HND and knowledge cards only after I approve the experiment review, and leave complex links, indexes, reconciliation, and publication checks disabled unless explicitly requested."
