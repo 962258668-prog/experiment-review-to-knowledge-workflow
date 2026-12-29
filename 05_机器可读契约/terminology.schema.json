@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/rd-ai-workbench/terminology.schema.json",
+  "title": "词库条目",
+  "type": "object",
+  "required": ["term_id", "canonical", "term_type", "scope", "status", "version"],
+  "properties": {
+    "term_id": {"type": "string"},
+    "canonical": {"type": "string"},
+    "aliases": {"type": "array", "items": {"type": "string"}},
+    "term_type": {"enum": ["domain_terms", "project_terms", "workflow_terms", "entities", "parameters"]},
+    "scope": {"type": "array", "items": {"type": "string"}},
+    "status": {"enum": ["candidate", "approved", "deprecated", "merged", "rejected"]},
+    "replacement_terms": {"type": "array", "items": {"type": "string"}},
+    "version": {"type": "string"},
+    "approved_by": {"type": ["string", "null"]},
+    "approved_at": {"type": ["string", "null"]},
+    "basis_refs": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

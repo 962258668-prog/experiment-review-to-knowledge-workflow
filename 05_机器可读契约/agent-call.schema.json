@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/rd-ai-workbench/agent-call.schema.json",
+  "title": "Agent 调用",
+  "type": "object",
+  "required": ["call_id", "goal", "identity_ref", "skill_route", "input_classification", "source_check", "write_policy", "status"],
+  "properties": {
+    "call_id": {"type": "string"},
+    "goal": {"type": "string"},
+    "identity_ref": {"type": "string"},
+    "skill_route": {"type": "array", "items": {"type": "string"}},
+    "input_classification": {"enum": ["experiment", "external_knowledge", "reporting", "governance", "unknown"]},
+    "source_check": {"enum": ["pending", "passed", "failed", "not_required"]},
+    "write_policy": {"enum": ["review_only", "candidate_write", "approved_write"]},
+    "status": {"enum": ["queued", "running", "blocked", "awaiting_user", "completed", "failed"]},
+    "result_refs": {"type": "array", "items": {"type": "string"}},
+    "stop_reason": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}

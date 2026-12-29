@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/rd-ai-workbench/report-audience.schema.json",
+  "title": "报告受众",
+  "type": "object",
+  "required": ["audience_type", "depth", "disclosure_boundary", "attachment_plan"],
+  "properties": {
+    "audience_type": {"enum": ["management", "project_director", "technical_review", "hospital_partner", "other"]},
+    "depth": {"enum": ["executive", "balanced", "technical", "restricted"]},
+    "disclosure_boundary": {"type": "array", "items": {"type": "string"}},
+    "attachment_plan": {"type": "array", "items": {"type": "string"}},
+    "decision_needed": {"type": "array", "items": {"type": "string"}},
+    "confirmed_state_refs": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

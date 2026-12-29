@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/rd-ai-workbench/management-metadata.schema.json",
+  "title": "管理元数据",
+  "type": "object",
+  "required": ["business_unit", "project_portfolio", "evidence_use", "decision_impact", "status"],
+  "properties": {
+    "business_unit": {"type": "string"},
+    "project_portfolio": {"type": "string"},
+    "product_line": {"type": ["string", "null"]},
+    "business_objective": {"type": "string"},
+    "evidence_use": {"type": "string"},
+    "decision_impact": {"enum": ["none", "low", "medium", "high"]},
+    "impact_scope": {"type": "array", "items": {"type": "string"}},
+    "reuse_scope": {"type": "array", "items": {"type": "string"}},
+    "related_roles": {"type": "array", "items": {"type": "string"}},
+    "conversion_status": {"enum": ["unknown", "exploratory", "candidate", "validated", "transferred", "retired"]},
+    "status": {"enum": ["draft", "candidate", "approved", "published", "superseded", "retracted"]}
+  },
+  "additionalProperties": false
+}

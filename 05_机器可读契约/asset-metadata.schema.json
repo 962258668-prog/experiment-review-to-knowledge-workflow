@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/rd-ai-workbench/asset-metadata.schema.json",
+  "title": "资产元数据",
+  "type": "object",
+  "required": ["asset_id", "asset_type", "title", "content_state", "versioning", "source_refs", "evidence"],
+  "properties": {
+    "asset_id": {"type": "string"},
+    "asset_type": {"enum": ["OBS", "ISS", "FND", "RULE", "REF", "HND", "REPORT", "LEARNING_PAGE"]},
+    "title": {"type": "string"},
+    "content_state": {"enum": ["draft", "review_draft", "candidate", "pending_user_approval", "approved", "published", "superseded", "retracted"]},
+    "source_refs": {"type": "array", "items": {"type": "object"}},
+    "evidence": {"type": "object"},
+    "versioning": {"type": "object"}
+  },
+  "additionalProperties": false
+}

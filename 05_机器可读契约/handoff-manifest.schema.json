@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/rd-ai-workbench/handoff-manifest.schema.json",
+  "title": "交接清单",
+  "type": "object",
+  "required": ["handoff_id", "task_id", "state", "input_refs", "skill_route", "checkpoints", "stop_conditions", "recovery", "approval_required"],
+  "properties": {
+    "handoff_id": {"type": "string"},
+    "task_id": {"type": "string"},
+    "identity_snapshot": {"type": "object"},
+    "input_refs": {"type": "array", "items": {"type": "string"}},
+    "skill_route": {"type": "array", "items": {"type": "string"}},
+    "source_versions": {"type": "array", "items": {"type": "string"}},
+    "state": {"type": "string"},
+    "checkpoints": {"type": "array", "items": {"type": "object"}},
+    "stop_conditions": {"type": "array", "items": {"type": "string"}},
+    "recovery": {"type": "object"},
+    "approval_required": {"type": "array", "items": {"type": "string"}},
+    "idempotency_key": {"type": "string"}
+  },
+  "additionalProperties": false
+}

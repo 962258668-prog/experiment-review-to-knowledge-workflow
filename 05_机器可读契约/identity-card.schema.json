@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/rd-ai-workbench/identity-card.schema.json",
+  "title": "身份卡",
+  "type": "object",
+  "required": ["identity_id", "kind", "status"],
+  "properties": {
+    "identity_id": {"type": "string"},
+    "kind": {"enum": ["workbench_agent_identity", "organization_project_identity"]},
+    "organization": {"type": ["string", "null"]},
+    "platform": {"type": ["string", "null"]},
+    "project": {"type": ["string", "null"]},
+    "owner": {"type": ["string", "null"]},
+    "approver": {"type": ["string", "null"]},
+    "scope": {"type": ["string", "array", "null"]},
+    "status": {"enum": ["draft", "candidate", "approved", "effective", "superseded", "retracted"]}
+  },
+  "additionalProperties": false
+}

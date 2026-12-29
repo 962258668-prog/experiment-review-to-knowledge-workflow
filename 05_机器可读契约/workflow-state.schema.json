@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/rd-ai-workbench/workflow-state.schema.json",
+  "title": "工作流状态",
+  "type": "object",
+  "required": ["workflow_id", "content_state", "approval_state", "implementation_state", "validation_state", "deployment_state", "publication_state"],
+  "properties": {
+    "workflow_id": {"type": "string"},
+    "content_state": {"enum": ["draft", "review_draft", "candidate", "approved", "published", "superseded", "retracted"]},
+    "approval_state": {"enum": ["pending_user_approval", "approved", "rejected", "not_required"]},
+    "implementation_state": {"enum": ["proposed", "in_progress", "effective", "superseded"]},
+    "validation_state": {"enum": ["not_started", "partial", "passed", "failed", "blocked"]},
+    "deployment_state": {"enum": ["not_deployed", "staged", "deployed", "rolled_back"]},
+    "publication_state": {"enum": ["private", "candidate", "published", "retracted"]},
+    "git_commit": {"type": ["string", "null"]},
+    "tests_passed": {"type": "boolean"}
+  },
+  "additionalProperties": false
+}
