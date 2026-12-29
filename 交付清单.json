@@ -1,0 +1,8 @@
+{
+  "包名称": "研发 AI 工作台三类工作流与 Skill 体系（脱敏公开版）",
+  "版本日期": "2026-12-29",
+  "公开仓库": "https://github.com/962258668-prog/experiment-review-to-knowledge-workflow",
+  "内容": "工作流、字段契约、模板、状态机、验证方法和 Agent 路由",
+  "排除": "人员、项目名称、绝对路径、内部链接、实验事实、受控标准正文、PDF、密钥和附件",
+  "release_ready": false
+}

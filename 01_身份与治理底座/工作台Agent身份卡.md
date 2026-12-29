@@ -1,4 +1,4 @@
-# Workbench Agent Identity Card
+# 工作台 Agent 身份卡
 
 ```yaml
 id: IDN-AGENT-WORKBENCH
@@ -14,3 +14,4 @@ write_policy:
   requires: explicit_scope_and_approval
   idempotent: true
 ```
+

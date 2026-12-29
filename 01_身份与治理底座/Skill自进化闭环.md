@@ -1,9 +1,9 @@
-# Skill Evolution Loop
+# Skill 自进化闭环
 
 ```text
-real task → log and annotation → issue classification → scope decision
-→ candidate delta → staged version → review → representative regression
-→ Git record → deployment and validation status → continued observation
+真实任务 → 工作日志和批注 → 问题分类 → 适用范围决策
+→ 候选差异 → 暂存版本 → 审阅 → 代表任务回归
+→ Git 记录 → 部署和验证状态 → 持续观察
 ```
 
-Each iteration records the original note, issue class, scope, target files, candidate delta, validation, limitations, approval, commit and deployment status.
+每次迭代记录原批注、问题分类、适用范围、目标文件、候选差异、验证结果、限制、批准状态、Git 提交和部署状态。

@@ -1,3 +1,3 @@
-# Stable IDs, Versions and Attachments
+# 稳定 ID、版本和附件规范
 
-Stable IDs are never reused. Each revision records parent, superseded asset and change summary. Attachments use content hashes and separate locator updates from identity. Original data is read-only and derived assets are stored separately. Public examples use placeholders and contain no real attachments.
+稳定 ID 不重复使用。每次修订记录父资产、被替代资产和变更摘要。附件使用内容哈希，并把定位更新与身份更新分开处理。原始数据只读，派生资产另存。公开示例使用占位符，不包含真实附件。

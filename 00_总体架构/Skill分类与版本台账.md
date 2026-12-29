@@ -1,12 +1,12 @@
-# Skill Categories
+# Skill 分类
 
-| Category | Capability | Public contract |
+| 类别 | 能力 | 公开契约 |
 |---|---|---|
-| Source and data | read controlled records, organize tables, calculate and validate | preserve originals and source references |
-| Experimental review | inspect variables, controls, repeats, anomalies and evidence | review-only first, human approval before write |
-| Knowledge assets | create stable IDs, cards, versioned notes and publish packages | card-level approval |
-| External knowledge | preserve source anchors and route minimal relevant methods | no controlled-standard originals in public repository |
-| Reporting | tailor information depth and disclosure to audience | reports cannot change scientific or management state |
-| Evolution | record corrections, propose skill deltas and run regressions | candidate → approved → deployed |
+| 来源与数据 | 读取受控记录、整理表格、计算和校验 | 保留原文和来源引用 |
+| 实验审阅 | 检查变量、对照、重复、异常和证据 | 首轮只审阅，写入前人工批准 |
+| 知识资产 | 生成稳定 ID、知识卡、版本笔记和发布包 | 逐卡批准 |
+| 外部知识 | 保留来源锚点，路由最小相关方法 | 公版不含受控标准原文 |
+| 汇报 | 按受众调整信息深度和披露 | 报告不能改变科学或管理状态 |
+| 自进化 | 记录纠偏、提出 Skill 差异并回归 | candidate → approved → deployed |
 
-Internal installation names and project-specific baselines are maintained in the private repository.
+内部安装名称和项目基线保留在私有仓库。

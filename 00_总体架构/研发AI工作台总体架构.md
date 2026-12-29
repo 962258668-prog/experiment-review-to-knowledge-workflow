@@ -1,25 +1,25 @@
-# R&D AI Workbench Architecture
+# 研发 AI 工作台总体架构
 
-## Purpose
+## 目标
 
-Turn experimental facts, calculations, methods, decisions and communication steps into traceable, reviewable and recoverable assets. Model output is never treated as the source of truth. Important judgments retain source references, evidence level, state and approval.
+把实验事实、计算、方法学、决策和沟通步骤转成可追溯、可审核、可恢复的资产。模型输出不作为事实源。重要判断必须保留来源、证据等级、状态和批准记录。
 
-## Three workstreams
+## 三条业务主线
 
-1. **Experimental data and knowledge assets**. Read source records, organize data, review science, obtain approval, create candidate cards and publish versioned notes.
-2. **External knowledge and method routing**. Preserve source anchors from note-taking tools, build structured learning materials and route controlled methods using minimal relevant sources.
-3. **R&D applications and reporting**. Confirm audience and disclosure boundary, then produce reports that state confirmed evidence, risks and decisions without silently changing project status.
+1. **实验数据与知识资产**。读取原始记录，整理数据，完成科学审阅，获得批准，生成候选卡并发布版本化笔记。
+2. **外部知识与方法学路由**。保留笔记工具中的来源锚点，生成结构化学习材料，并用最小相关来源回答受控方法问题。
+3. **研发应用与汇报**。确认受众和披露边界，基于已确认的证据、风险和决策事项生成报告，不静默改变项目状态。
 
-## Shared foundation
+## 共享底座
 
-Every asset separates identity, asset metadata, management metadata, business context, source references, evidence, approval, attachments, relations, versioning and provenance. Identity is not inferred from experimental facts.
+所有资产分开记录身份、资产元数据、管理元数据、业务语境、来源引用、证据、批准、附件、关系、版本和溯源。身份信息不从实验事实反向推断。
 
-## Unified call chain
+## 统一调用链
 
 ```text
-user goal → identity and permission → input classification → skill route
-→ source/version check → structured handoff → model judgment
-→ deterministic script → human review → publish or remain candidate
+用户目标 → 身份与权限 → 输入分类 → Skill 路由
+→ 来源和版本检查 → 结构化交接 → 模型判断
+→ 确定性脚本 → 人工审核 → 发布或保持候选
 ```
 
-The public package contains no personnel, project names, absolute paths, internal links, experimental facts, controlled-standard originals, PDFs, credentials or attachments.
+公开包不包含人员、项目名称、绝对路径、内部链接、实验事实、受控标准原文、PDF、凭据或附件。

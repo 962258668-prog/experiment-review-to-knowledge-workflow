@@ -1,5 +1,5 @@
-# Agent Call Map
+# Agent 调用总图
 
-Skills define trigger, scope, inputs, outputs and approval gates. MCP connects controlled resources. CLI/scripts perform deterministic work. Agents interpret goals, route tasks, explain candidates, hand off and communicate.
+Skill 定义触发条件、业务边界、输入、输出和审核门槛。MCP 连接受控资源。CLI/脚本执行确定性操作。Agent 理解目标、路由任务、解释候选、交接和沟通。
 
-Every task records a task ID, identity snapshot, input references, skill route, source versions, state, checkpoints, stop conditions, recovery position and approval requirements. Failure preserves the original state and reason.
+每个任务记录任务 ID、身份快照、输入引用、Skill 路由、来源版本、状态、检查点、停止条件、恢复位置和批准要求。失败时保留原状态和原因。
