@@ -1,0 +1,7 @@
+interface:
+  display_name: "决策后实验行动双向对账"
+  short_description: "仅在明确要求时执行决策—行动—实验对账"
+  default_prompt: "Use $ivd-decision-action-reconciliation to compare published IVD evidence with post-decision experiment actions, generate a candidate status reconciliation, and stop at the human confirmation gate before any Obsidian write-back."
+
+policy:
+  allow_implicit_invocation: true

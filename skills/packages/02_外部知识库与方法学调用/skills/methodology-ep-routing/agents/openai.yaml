@@ -1,0 +1,6 @@
+interface:
+  display_name: "方法学评价EP文件的调用与问题的回答"
+  short_description: "从32项CLSI方法学标准中逐步检索、定位并引用相关依据"
+  default_prompt: "Use $methodology-ep-routing to route this method evaluation question to the right CLSI evidence."
+policy:
+  allow_implicit_invocation: true

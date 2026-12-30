@@ -1,0 +1,7 @@
+interface:
+  display_name: "IVD QD-LFIA Data"
+  short_description: "电子实验记录、实验设计、表格格式与QD-LFIA数据规则"
+  default_prompt: "Use $ivd-qdot-lfia-data to generate final electronic QD-LFIA experiment-record workbooks directly when executable, using recognition/extraction only as internal steps; maintain rules, section 6 design logic, and table-formatting requirements."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,273 @@
+<div style="font-family:Arial,Helvetica,sans-serif;background:#f6f8fb;color:#1f2937;padding:16px;line-height:1.5;max-width:980px">
+  <h2 style="margin:0 0 8px 0;font-size:20px">原始数据参数面板</h2>
+  <p style="margin:0 0 16px 0;color:#4b5563">粘贴腾讯文档链接或本地工作簿路径，选择实验范围和输出规则后生成结构化参数。本面板用于右侧预览和参数收集；源表默认只读，在线表格写回、本地另存和最终交付均按下方配置执行。处理多个实验时，先识别全部源表、排序模板和导入模板，再按确认后的模板输出。</p>
+
+  <div style="margin:0 0 12px 0;padding:12px;border:1px solid #dc2626;border-radius:8px;background:#fef2f2;color:#7f1d1d">
+    <strong>在线处理前置条件：</strong>必须提供有效的 https://docs.qq.com/sheet/... 链接；接收方必须在自己的 WorkBuddy 会话中连接并授权腾讯文档；当前账号必须拥有该文档读取或协作权限。面板和 Skill 不保存、不携带、不能绕过腾讯文档授权。本地工作簿模式不依赖腾讯文档授权。
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">
+    <label style="display:flex;flex-direction:column;gap:6px;grid-column:1/-1">
+      <span>腾讯文档链接</span>
+      <input id="tencentDocUrl" type="text" placeholder="https://docs.qq.com/sheet/..." style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>本地工作簿路径</span>
+      <input id="localWorkbookPath" type="text" placeholder="C:/path/to/workbook.xlsx" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>处理范围</span>
+      <input id="processScope" type="text" placeholder="留空处理全部正式实验源表" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>原始数据类型</span>
+      <select id="dataType" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+        <option value="auto">自动识别</option>
+        <option value="reference-interval">参考区间</option>
+        <option value="reportable-range">可报告区间</option>
+        <option value="stability">样本稳定性</option>
+        <option value="precision">精密度</option>
+        <option value="blank-limit">空白限</option>
+        <option value="detection-limit">检出限</option>
+        <option value="quantitation-limit">定量限</option>
+        <option value="specificity">分析特异性</option>
+        <option value="trueness">正确度</option>
+        <option value="anticoagulant">抗凝剂</option>
+        <option value="applicable-sample">适用样本</option>
+        <option value="curve-expiry">校准曲线效期</option>
+        <option value="calibration-qc-stability">校准质控稳定性</option>
+      </select>
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>项目名称/简写</span>
+      <input id="projectName" type="text" placeholder="KL-6 / 项目简称" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>排序表模板页</span>
+      <input id="sortingTemplateSheets" type="text" placeholder="留空则按实验和模板结构识别" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>导入表模板页</span>
+      <input id="importTemplateSheets" type="text" placeholder="导入表模板_参考区间, 导入表模板_精密度" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>操作人/仪器号</span>
+      <input id="operatorInstrument" type="text" placeholder="操作人；仪器号可另写在备注" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>仪器型号</span>
+      <select id="instrumentModel" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+        <option value="auto">从仪器记录自动识别</option>
+        <option value="i2910">Shine i2910（18秒/条，60物理样本/轮）</option>
+        <option value="i1910">Shine i1910（30秒/条）</option>
+      </select>
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>均匀性识别</span>
+      <select id="uniformityMode" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+        <option value="auto">按表名和区段自动识别</option>
+        <option value="force-per-test">当前范围为均匀性，每次检测独立编号</option>
+        <option value="disabled">当前范围不含均匀性</option>
+      </select>
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>时间随机种子</span>
+      <input id="scheduleRandomSeed" type="text" placeholder="留空则由项目、事件和日期稳定生成" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>输出模式</span>
+      <select id="outputMode" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+        <option value="tencent-docs">腾讯文档内生成/同步</option>
+        <option value="full-project-local">完整项目生成（适配器+共享核心）</option>
+        <option value="local-save-as-new">本地另存修改版</option>
+        <option value="validate">仅核验，不写回</option>
+      </select>
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>本地输出目录</span>
+      <input id="outputDirectory" type="text" placeholder="本地另存时填写；不写死路径" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>归档目录</span>
+      <input id="archiveRoot" type="text" placeholder="本次任务指定；不填则执行时询问" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+  </div>
+
+  <div style="margin-top:12px;padding:12px;border:1px solid #2563eb;border-radius:8px;background:#eff6ff;color:#1e3a8a">
+    <strong>固定核验规则：</strong>源文件默认只读并另存；校准时间按主曲线日期分组，同一天时间点完全相同，不同天时间点不同，统一落在 07:30:00-07:59:59；排序表、导入表、回算追溯表、每日时间汇总和核验报告必须整体同步，出现阻断项不得交付。
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px">
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>发光值回算模式</span>
+      <select id="recalculationMode" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+        <option value="project-software">优先项目指定 ELISA 软件</option>
+        <option value="software-only">仅使用指定软件</option>
+        <option value="local-4pl-review">允许 local-4PL 专项复核</option>
+      </select>
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>ELISA 软件路径</span>
+      <input id="elisaSoftwarePath" type="text" placeholder="按当前项目填写，不写死到面板" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>布局清单路径</span>
+      <input id="adapterManifestPath" type="text" placeholder="已审核 adapter manifest；源页变更时重新编译" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>适配器/清单版本</span>
+      <input id="adapterManifestVersion" type="text" value="schema-v1" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>交付内容</span>
+      <input id="outputArtifacts" type="text" value="识别报告,排序表,导入表,回算追溯表,每日时间汇总,核验报告" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>源文件策略</span>
+      <select id="sourceFilePolicy" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px">
+        <option value="read-only-save-as-new">只读源文件并另存修改版</option>
+        <option value="overwrite-after-confirmation">核验并确认后允许覆盖</option>
+      </select>
+    </label>
+  </div>
+
+  <div style="margin-top:12px;padding:12px;border:1px solid #f59e0b;border-radius:8px;background:#fffbeb;color:#78350f">
+    <strong>模板识别规则：</strong>用户给出的原表和模板是权威输入，完善工具时只读不改。排序表表头按对应实验的排序模板识别；导入表表头按用户已确认的导入模板识别。当前项目若所有导入表表头一致，就统一沿用该导入模板，不能把排序表中的“样本浓度”等专属字段擅自加进导入表。缺少模板、模板冲突或表头识别失败时，应阻断并先确认。
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px">
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>一句话要求</span>
+      <textarea id="requestText" rows="5" placeholder="例如：只处理 S100 后面的表 / 郴州冰箱编号改为 010182" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px;resize:vertical"></textarea>
+    </label>
+    <label style="display:flex;flex-direction:column;gap:6px">
+      <span>备注</span>
+      <textarea id="notes" rows="5" placeholder="可填写地点、签名规则、特殊分页或待确认事项" style="padding:10px;border:1px solid #cbd5e1;border-radius:6px;resize:vertical"></textarea>
+    </label>
+  </div>
+
+  <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+    <button onclick="generateConfig()" style="padding:10px 14px;border:0;border-radius:6px;background:#2563eb;color:#fff;cursor:pointer">生成配置</button>
+    <button onclick="fillExample()" style="padding:10px 14px;border:1px solid #94a3b8;border-radius:6px;background:#fff;color:#1f2937;cursor:pointer">填入示例</button>
+    <button onclick="copyConfig()" style="padding:10px 14px;border:1px solid #94a3b8;border-radius:6px;background:#fff;color:#1f2937;cursor:pointer">复制 JSON</button>
+    <button onclick="clearForm()" style="padding:10px 14px;border:1px solid #94a3b8;border-radius:6px;background:#fff;color:#1f2937;cursor:pointer">清空</button>
+  </div>
+
+  <pre id="output" style="margin-top:12px;padding:12px;background:#0f172a;color:#e2e8f0;border-radius:6px;overflow:auto;white-space:pre-wrap"></pre>
+</div>
+
+<script>
+  function isValidTencentDocsUrl(url) {
+    return /^https:\/\/docs\.qq\.com\/sheet\/\S+$/i.test(String(url || '').trim());
+  }
+
+  function collectConfig() {
+    return {
+      tencentDocUrl: document.getElementById('tencentDocUrl').value.trim(),
+      localWorkbookPath: document.getElementById('localWorkbookPath').value.trim(),
+      processScope: document.getElementById('processScope').value.trim(),
+      dataType: document.getElementById('dataType').value,
+      projectName: document.getElementById('projectName').value.trim(),
+      sortingTemplateSheets: document.getElementById('sortingTemplateSheets').value.trim(),
+      importTemplateSheets: document.getElementById('importTemplateSheets').value.trim(),
+      importTemplatePolicy: 'match-confirmed-template-block-if-missing-or-conflicting',
+      operatorInstrument: document.getElementById('operatorInstrument').value.trim(),
+      instrumentModel: document.getElementById('instrumentModel').value,
+      uniformityMode: document.getElementById('uniformityMode').value,
+      scheduleRandomSeed: document.getElementById('scheduleRandomSeed').value.trim(),
+      schedulingPolicy: 'physical-sample-numbering; i2910-capacity-60; changed-repeat-count-same-round-plus-10s; next-round-last-completion-plus-random-5-to-10m; first-result-random-20-to-23m; i2910-18s-i1910-30s',
+      outputMode: document.getElementById('outputMode').value,
+      outputDirectory: document.getElementById('outputDirectory').value.trim(),
+      archiveRoot: document.getElementById('archiveRoot').value.trim(),
+      recalculationMode: document.getElementById('recalculationMode').value,
+      elisaSoftwarePath: document.getElementById('elisaSoftwarePath').value.trim(),
+      adapterManifestPath: document.getElementById('adapterManifestPath').value.trim(),
+      adapterManifestVersion: document.getElementById('adapterManifestVersion').value.trim(),
+      experimentCalculationPolicy: 'default-x-to-y-four-parameter-y-log10; explicit-raw-rlu-only-emission-passthrough',
+      outputArtifacts: document.getElementById('outputArtifacts').value.trim(),
+      sourceFilePolicy: document.getElementById('sourceFilePolicy').value,
+      requestText: document.getElementById('requestText').value.trim(),
+      notes: document.getElementById('notes').value.trim(),
+      calibrationTimeRule: 'same-main-curve-date-same-time-different-date-different-time-073000-to-075959',
+      mainCurvePolicy: 'match-by-detection-batch-and-nearest-date-not-after-detection-date',
+      recalculationPolicy: 'group-by-detection-batch-and-main-curve-date-save-each-successful-group',
+      validationLevel: 'blocking',
+      readMode: 'current-workbuddy-tencent-docs-connector',
+      outputPolicy: 'tencent-docs-main-flow-local-files-read-only-save-as-new',
+      archivePolicy: 'use-user-specified-directory-ask-if-empty',
+      dailyMemoryPolicy: 'append-project-memory-YYYY-MM-DD',
+      tencentDocsPrerequisites: 'valid-docs-qq-sheet-url-current-workbuddy-connector-authorized-current-account-readable',
+      localWorkbookPrerequisites: 'no-tencent-docs-auth-required'
+    };
+  }
+
+  function render() {
+    document.getElementById('output').textContent = JSON.stringify(collectConfig(), null, 2);
+  }
+
+  function generateConfig() {
+    const config = collectConfig();
+    if (config.outputMode === 'tencent-docs' && !isValidTencentDocsUrl(config.tencentDocUrl)) {
+      document.getElementById('output').textContent = '在线处理已阻断：请先粘贴有效的 https://docs.qq.com/sheet/... 链接。\n\n还需要确认当前 WorkBuddy 会话已连接并授权腾讯文档，且当前账号拥有该文档读取或协作权限。本地工作簿模式不受此限制。';
+      return;
+    }
+    render();
+  }
+
+  function fillExample() {
+    document.getElementById('tencentDocUrl').value = 'https://docs.qq.com/sheet/example';
+    document.getElementById('localWorkbookPath').value = 'C:/workbooks/project.xlsx';
+    document.getElementById('processScope').value = '处理全部正式实验源表';
+    document.getElementById('dataType').value = 'auto';
+    document.getElementById('projectName').value = 'KL-6';
+    document.getElementById('sortingTemplateSheets').value = '排序表模板_按实验类型匹配';
+    document.getElementById('importTemplateSheets').value = '导入表模板_参考区间, 导入表模板_精密度';
+    document.getElementById('operatorInstrument').value = '操作人：朱冬冬；仪器号：按仪器使用记录识别';
+    document.getElementById('instrumentModel').value = 'i2910';
+    document.getElementById('uniformityMode').value = 'auto';
+    document.getElementById('scheduleRandomSeed').value = '';
+    document.getElementById('outputMode').value = 'local-save-as-new';
+    document.getElementById('outputDirectory').value = 'C:/workbooks/output';
+    document.getElementById('archiveRoot').value = '';
+    document.getElementById('recalculationMode').value = 'project-software';
+    document.getElementById('elisaSoftwarePath').value = '按当前项目指定';
+    document.getElementById('adapterManifestPath').value = 'C:/workbooks/adapter-manifests/project-reviewed-v1.json';
+    document.getElementById('adapterManifestVersion').value = 'schema-v1';
+    document.getElementById('outputArtifacts').value = '识别报告,排序表,导入表,回算追溯表,每日时间汇总,核验报告';
+    document.getElementById('sourceFilePolicy').value = 'read-only-save-as-new';
+    document.getElementById('requestText').value = '按最终规则处理；同一主曲线日期校准时间相同，不同日期使用不同时间点；完成核验后交付';
+    document.getElementById('notes').value = '示例配置，仅用于侧边页交互演示';
+    render();
+  }
+
+  async function copyConfig() {
+    const text = JSON.stringify(collectConfig(), null, 2);
+    try {
+      await navigator.clipboard.writeText(text);
+      document.getElementById('output').textContent = text + '\n\n已复制到剪贴板';
+    } catch (e) {
+      document.getElementById('output').textContent = text + '\n\n复制失败，请手动选择文本';
+    }
+  }
+
+  function clearForm() {
+    document.querySelectorAll('input, textarea, select').forEach(el => {
+      if (el.id === 'outputArtifacts') {
+        el.value = '识别报告,排序表,导入表,回算追溯表,每日时间汇总,核验报告';
+      } else if (el.id === 'adapterManifestVersion') {
+        el.value = 'schema-v1';
+      } else if (el.tagName === 'SELECT') {
+        el.selectedIndex = 0;
+      } else {
+        el.value = '';
+      }
+    });
+    render();
+  }
+
+  document.querySelectorAll('input, textarea, select').forEach(el => {
+    el.addEventListener('input', render);
+    el.addEventListener('change', render);
+  });
+  render();
+</script>

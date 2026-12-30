@@ -1,0 +1,7 @@
+interface:
+  display_name: "从 Obsidian 数据到 PPT 制作"
+  short_description: "从 Obsidian 实验证据制作可追溯研发汇报 PPT"
+  default_prompt: "Use $obsidian-molecular-ppt-report to build a traceable molecular R&D PPT from the specified Obsidian database, preserving original experiment dates, evidence boundaries, and clickable source links."
+
+policy:
+  allow_implicit_invocation: true

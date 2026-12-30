@@ -20,3 +20,12 @@ tokens/
 cache/
 build/
 .tmp/
+
+# 技能包自带的空白模板、教学数据和示例资源需要随 Skill 分发
+!skills/**
+!skills/packages/**/assets/**
+
+__pycache__/
+*.pyc
+.venv/
+.nuoyan/

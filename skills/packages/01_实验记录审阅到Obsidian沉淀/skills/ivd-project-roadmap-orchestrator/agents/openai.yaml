@@ -1,0 +1,4 @@
+interface:
+  display_name: "IVD项目总路线编排"
+  short_description: "串联实验审阅、阶段复盘和管理汇报，持续维护项目总图与阶段状态"
+  default_prompt: "Use $ivd-project-roadmap-orchestrator to synchronize IVD experiment handoffs, close the current stage, update the roadmap version, and prepare the next-stage charter."

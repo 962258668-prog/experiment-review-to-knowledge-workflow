@@ -1,0 +1,16 @@
+{
+  "skill_name": "",
+  "display_name": "",
+  "purpose": "",
+  "target_users": [],
+  "typical_requests": [],
+  "negative_examples": [],
+  "supported_inputs": [],
+  "expected_outputs": [],
+  "supported_workflows": [],
+  "out_of_scope": [],
+  "high_risk_actions": [],
+  "required_confirmations": [],
+  "target_location": "",
+  "assumptions": []
+}

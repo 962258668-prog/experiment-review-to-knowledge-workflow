@@ -1,0 +1,16 @@
+{
+  "proposal_id": "",
+  "target_skill": "",
+  "target_version": "",
+  "source_observations": [],
+  "changes": [],
+  "approved_by_user": false,
+  "diff_confirmed_by_user": false,
+  "validation": {
+    "structure_ready": false,
+    "new_behavior_ready": false,
+    "regression_ready": false,
+    "negative_case_ready": false,
+    "release_ready": false
+  }
+}

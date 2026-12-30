@@ -1,0 +1,17 @@
+{
+  "name": "03_研发汇报与文档生成",
+  "title": "研发 HTML/PPT 汇报、文档、表格与 PDF 交付",
+  "path": "skills/packages/03_研发汇报与文档生成",
+  "skills": [
+    "ivd-html-rd-report",
+    "obsidian-molecular-ppt-report",
+    "experiment-record-boss-report",
+    "image-svg-pptx-pro",
+    "doc-coauthoring",
+    "docx",
+    "pptx",
+    "pdf",
+    "xlsx",
+    "microsoft-todo-from-chat"
+  ]
+}

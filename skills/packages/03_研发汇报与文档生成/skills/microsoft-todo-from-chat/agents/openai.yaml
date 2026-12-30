@@ -1,0 +1,4 @@
+interface:
+  display_name: "Microsoft To Do From Chat"
+  short_description: "Summarize chat into Microsoft To Do tasks."
+  default_prompt: "Use $microsoft-todo-from-chat to summarize this conversation into Microsoft To Do tasks."

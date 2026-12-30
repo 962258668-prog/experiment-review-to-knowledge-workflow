@@ -1,0 +1,9 @@
+{
+  "name": "02_外部知识库与方法学调用",
+  "title": "方法学 Wiki 建库与 EP 方法学路由",
+  "path": "skills/packages/02_外部知识库与方法学调用",
+  "skills": [
+    "ivd-methodology-wiki-builder",
+    "methodology-ep-routing"
+  ]
+}

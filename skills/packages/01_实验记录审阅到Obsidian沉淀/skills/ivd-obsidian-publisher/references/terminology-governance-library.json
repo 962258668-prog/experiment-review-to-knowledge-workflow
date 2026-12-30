@@ -1,0 +1,121 @@
+{
+  "schema": "ivd-terminology-governance-library-v1",
+  "status": "template",
+  "generated_at": "2026-12-30",
+  "approved_at": null,
+  "approved_by": "public_example",
+  "categories": [
+    "研发领域",
+    "检测对象",
+    "样本与基质",
+    "检测平台",
+    "扩增与分子方法",
+    "免疫层析与信号标记体系",
+    "试剂与材料",
+    "性能评价",
+    "实验设计与质量控制",
+    "异常与问题",
+    "证据与知识资产",
+    "项目决策与商业判断",
+    "工艺制造与转化",
+    "监管注册与质量体系"
+  ],
+  "metadata_scope": {
+    "exempt": [
+      "RAW",
+      "TEMPLATE",
+      "UNKNOWN"
+    ],
+    "required": [
+      "ACT",
+      "CHG",
+      "DEC",
+      "DERIVED",
+      "FND",
+      "HND",
+      "ISS",
+      "JR",
+      "OBS",
+      "REF",
+      "RM",
+      "RULE",
+      "SRC",
+      "STG",
+      "DIR"
+    ]
+  },
+  "tag_rules": [
+    "标签用于稳定分类、聚类和筛选",
+    "复合方法、平台和材料词拆成可复用原子标签",
+    "类型、状态、编号、读出名称和泛化动作不作为标签",
+    "具体编号和参数优先作为关键词",
+    "历史词仅用于兼容检索，新生成资料只使用批准词",
+    "标签机器值不得含空白字符"
+  ],
+  "keyword_rules": [
+    "关键词用于具体对象、材料、编号、参数、异常表现、方法角色和细粒度检索",
+    "统一大小写、单位、连字符和错字",
+    "关键词可与标签并存，但不得用资料类型、状态、日期或稳定 ID 充数",
+    "新词先进入候选并人工批准"
+  ],
+  "candidate_workflow": {
+    "allowed_statuses": [
+      "candidate",
+      "approved",
+      "deprecated",
+      "merged",
+      "rejected"
+    ],
+    "automatic_creation": "candidate_only",
+    "approval_gate": "user_confirmation",
+    "new_content_policy": "approved_terms_only",
+    "historical_compatibility": "synonyms_and_deprecated_terms_remain_searchable"
+  },
+  "compatibility_groups": [],
+  "source_artifacts": [],
+  "tags": [
+    {
+      "tag_id": "TAG-PUBLIC-EXAMPLE-001",
+      "canonical": "示例检测平台",
+      "label_zh": "示例检测平台",
+      "category": "检测平台",
+      "synonyms": [],
+      "allowed_document_types": [
+        "OBS",
+        "ISS",
+        "FND",
+        "RULE",
+        "REF",
+        "HND"
+      ],
+      "status": "approved",
+      "count": 0,
+      "source_paths": [
+        "public_example_only"
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "keyword_id": "KW-PUBLIC-EXAMPLE-001",
+      "canonical": "示例参数",
+      "label_zh": "示例参数",
+      "category": "实验设计与质量控制",
+      "synonyms": [],
+      "allowed_document_types": [
+        "OBS",
+        "ISS",
+        "FND",
+        "RULE",
+        "REF",
+        "HND"
+      ],
+      "status": "approved",
+      "count": 0,
+      "source_paths": [
+        "public_example_only"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-30"
+}

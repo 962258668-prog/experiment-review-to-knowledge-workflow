@@ -1,0 +1,7 @@
+interface:
+  display_name: "Skilltopo Router"
+  short_description: "Route and diagnose Codex skills with skilltopo."
+  default_prompt: "Use $skilltopo-router to recommend, validate, or map Codex skills for this request."
+
+policy:
+  allow_implicit_invocation: true

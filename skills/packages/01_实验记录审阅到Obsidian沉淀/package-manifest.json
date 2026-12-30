@@ -1,0 +1,18 @@
+{
+  "name": "01_实验记录审阅到Obsidian沉淀",
+  "title": "实验记录 → 数据整理 → 审阅 → 知识卡 → Obsidian",
+  "path": "skills/packages/01_实验记录审阅到Obsidian沉淀",
+  "skills": [
+    "tencent-docs",
+    "original-data-sorting-tool",
+    "ivd-qdot-lfia-data",
+    "ivd-experiment-record-review",
+    "ivd-experiment-knowledge-pipeline",
+    "ivd-rd-knowledge-assets",
+    "ivd-obsidian-publisher",
+    "ivd-stage-retrospective",
+    "ivd-project-roadmap-orchestrator",
+    "ivd-decision-action-reconciliation",
+    "ivd-relationship-network-governance"
+  ]
+}

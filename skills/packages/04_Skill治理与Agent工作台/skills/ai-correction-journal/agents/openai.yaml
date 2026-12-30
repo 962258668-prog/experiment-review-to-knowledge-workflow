@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI 工作进化日志"
+  short_description: "按语境收集纠偏与隐性需求，集中审阅并对账后交接受控技能迭代"
+  default_prompt: "使用 $ai-correction-journal 整理我指定上下文中的纠偏、明确要求与隐性需求候选，保留适用条件，先记录后集中澄清和审阅。"
+policy:
+  allow_implicit_invocation: true

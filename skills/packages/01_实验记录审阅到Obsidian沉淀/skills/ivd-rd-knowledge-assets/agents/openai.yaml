@@ -1,0 +1,4 @@
+interface:
+  display_name: "IVD 研发知识资产"
+  short_description: "基于已确认审阅稿生成可追溯知识卡候选"
+  default_prompt: "从已由用户确认的实验记录审阅稿中提取 OBS、ISS、FND、RULE、REF 候选卡，保留基本来源追溯；除非明确要求，不生成复杂关系、索引或双向链接。"

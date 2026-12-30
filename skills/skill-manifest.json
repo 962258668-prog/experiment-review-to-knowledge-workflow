@@ -1,0 +1,385 @@
+{
+  "name": "研发 AI 工作台公开 Skill 包",
+  "generated_at": "2026-12-30",
+  "source": "本公开仓库内置技能包",
+  "target": "skills/",
+  "installable": true,
+  "public_scope": "仅包含四个工作流包的通用方法、Skill 源码、脚本、模板与校验文件",
+  "excluded_skills": [
+    "marginnote-obsidian-database-builder"
+  ],
+  "skills": [
+    {
+      "name": "ivd-decision-action-reconciliation",
+      "package": "01_实验记录审阅到Obsidian沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀/skills/ivd-decision-action-reconciliation",
+      "skill_file": true,
+      "included_files": 4,
+      "included_bytes": 22147,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "ivd-experiment-knowledge-pipeline",
+      "package": "01_实验记录审阅到Obsidian沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀/skills/ivd-experiment-knowledge-pipeline",
+      "skill_file": true,
+      "included_files": 4,
+      "included_bytes": 75255,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "ivd-experiment-record-review",
+      "package": "01_实验记录审阅到Obsidian沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀/skills/ivd-experiment-record-review",
+      "skill_file": true,
+      "included_files": 15,
+      "included_bytes": 143166,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "ivd-obsidian-publisher",
+      "package": "01_实验记录审阅到Obsidian沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀/skills/ivd-obsidian-publisher",
+      "skill_file": true,
+      "included_files": 19,
+      "included_bytes": 152609,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "ivd-project-roadmap-orchestrator",
+      "package": "01_实验记录审阅到Obsidian沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀/skills/ivd-project-roadmap-orchestrator",
+      "skill_file": true,
+      "included_files": 6,
+      "included_bytes": 38826,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "ivd-qdot-lfia-data",
+      "package": "01_实验记录审阅到Obsidian沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀/skills/ivd-qdot-lfia-data",
+      "skill_file": true,
+      "included_files": 14,
+      "included_bytes": 418647,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "ivd-rd-knowledge-assets",
+      "package": "01_实验记录审阅到Obsidian沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀/skills/ivd-rd-knowledge-assets",
+      "skill_file": true,
+      "included_files": 4,
+      "included_bytes": 53839,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "ivd-relationship-network-governance",
+      "package": "01_实验记录审阅到Obsidian沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀/skills/ivd-relationship-network-governance",
+      "skill_file": true,
+      "included_files": 3,
+      "included_bytes": 33082,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "ivd-stage-retrospective",
+      "package": "01_实验记录审阅到Obsidian沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀/skills/ivd-stage-retrospective",
+      "skill_file": true,
+      "included_files": 8,
+      "included_bytes": 25168,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "original-data-sorting-tool",
+      "package": "01_实验记录审阅到Obsidian沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀/skills/original-data-sorting-tool",
+      "skill_file": true,
+      "included_files": 20,
+      "included_bytes": 316766,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "tencent-docs",
+      "package": "01_实验记录审阅到Obsidian沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀/skills/tencent-docs",
+      "skill_file": true,
+      "included_files": 89,
+      "included_bytes": 1168838,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": [
+        "setup.sh"
+      ]
+    },
+    {
+      "name": "ivd-methodology-wiki-builder",
+      "package": "02_外部知识库与方法学调用",
+      "path": "skills/packages/02_外部知识库与方法学调用/skills/ivd-methodology-wiki-builder",
+      "skill_file": true,
+      "included_files": 21,
+      "included_bytes": 206267,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "methodology-ep-routing",
+      "package": "02_外部知识库与方法学调用",
+      "path": "skills/packages/02_外部知识库与方法学调用/skills/methodology-ep-routing",
+      "skill_file": true,
+      "included_files": 8,
+      "included_bytes": 81705,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "doc-coauthoring",
+      "package": "03_研发汇报与文档生成",
+      "path": "skills/packages/03_研发汇报与文档生成/skills/doc-coauthoring",
+      "skill_file": true,
+      "included_files": 1,
+      "included_bytes": 15815,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "docx",
+      "package": "03_研发汇报与文档生成",
+      "path": "skills/packages/03_研发汇报与文档生成/skills/docx",
+      "skill_file": true,
+      "included_files": 61,
+      "included_bytes": 1121303,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "experiment-record-boss-report",
+      "package": "03_研发汇报与文档生成",
+      "path": "skills/packages/03_研发汇报与文档生成/skills/experiment-record-boss-report",
+      "skill_file": true,
+      "included_files": 6,
+      "included_bytes": 28807,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "image-svg-pptx-pro",
+      "package": "03_研发汇报与文档生成",
+      "path": "skills/packages/03_研发汇报与文档生成/skills/image-svg-pptx-pro",
+      "skill_file": true,
+      "included_files": 21,
+      "included_bytes": 53032,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": [
+        "requirements.txt"
+      ]
+    },
+    {
+      "name": "ivd-html-rd-report",
+      "package": "03_研发汇报与文档生成",
+      "path": "skills/packages/03_研发汇报与文档生成/skills/ivd-html-rd-report",
+      "skill_file": true,
+      "included_files": 12,
+      "included_bytes": 32392,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "microsoft-todo-from-chat",
+      "package": "03_研发汇报与文档生成",
+      "path": "skills/packages/03_研发汇报与文档生成/skills/microsoft-todo-from-chat",
+      "skill_file": true,
+      "included_files": 3,
+      "included_bytes": 6701,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "obsidian-molecular-ppt-report",
+      "package": "03_研发汇报与文档生成",
+      "path": "skills/packages/03_研发汇报与文档生成/skills/obsidian-molecular-ppt-report",
+      "skill_file": true,
+      "included_files": 10,
+      "included_bytes": 48351,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "pdf",
+      "package": "03_研发汇报与文档生成",
+      "path": "skills/packages/03_研发汇报与文档生成/skills/pdf",
+      "skill_file": true,
+      "included_files": 12,
+      "included_bytes": 58692,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "pptx",
+      "package": "03_研发汇报与文档生成",
+      "path": "skills/packages/03_研发汇报与文档生成/skills/pptx",
+      "skill_file": true,
+      "included_files": 59,
+      "included_bytes": 1129944,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "xlsx",
+      "package": "03_研发汇报与文档生成",
+      "path": "skills/packages/03_研发汇报与文档生成/skills/xlsx",
+      "skill_file": true,
+      "included_files": 54,
+      "included_bytes": 1093063,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "ai-correction-journal",
+      "package": "04_Skill治理与Agent工作台",
+      "path": "skills/packages/04_Skill治理与Agent工作台/skills/ai-correction-journal",
+      "skill_file": true,
+      "included_files": 11,
+      "included_bytes": 25398,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "ai-learning-for-rd-and-medical-teams",
+      "package": "04_Skill治理与Agent工作台",
+      "path": "skills/packages/04_Skill治理与Agent工作台/skills/ai-learning-for-rd-and-medical-teams",
+      "skill_file": true,
+      "included_files": 21,
+      "included_bytes": 149172,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "skill-iteration-and-update",
+      "package": "04_Skill治理与Agent工作台",
+      "path": "skills/packages/04_Skill治理与Agent工作台/skills/skill-iteration-and-update",
+      "skill_file": true,
+      "included_files": 27,
+      "included_bytes": 73505,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    },
+    {
+      "name": "skilltopo-router",
+      "package": "04_Skill治理与Agent工作台",
+      "path": "skills/packages/04_Skill治理与Agent工作台/skills/skilltopo-router",
+      "skill_file": true,
+      "included_files": 3,
+      "included_bytes": 4399,
+      "excluded_files": 0,
+      "excluded_runtime_files": 0,
+      "entrypoints": []
+    }
+  ],
+  "packages": [
+    {
+      "name": "01_实验记录审阅到Obsidian沉淀",
+      "title": "实验记录、数据整理、审阅、知识卡与 Obsidian 沉淀",
+      "path": "skills/packages/01_实验记录审阅到Obsidian沉淀",
+      "skills": [
+        "ivd-decision-action-reconciliation",
+        "ivd-experiment-knowledge-pipeline",
+        "ivd-experiment-record-review",
+        "ivd-obsidian-publisher",
+        "ivd-project-roadmap-orchestrator",
+        "ivd-qdot-lfia-data",
+        "ivd-rd-knowledge-assets",
+        "ivd-relationship-network-governance",
+        "ivd-stage-retrospective",
+        "original-data-sorting-tool",
+        "tencent-docs"
+      ]
+    },
+    {
+      "name": "02_外部知识库与方法学调用",
+      "title": "方法学 Wiki 建库与 EP 方法学路由",
+      "path": "skills/packages/02_外部知识库与方法学调用",
+      "skills": [
+        "ivd-methodology-wiki-builder",
+        "methodology-ep-routing"
+      ]
+    },
+    {
+      "name": "03_研发汇报与文档生成",
+      "title": "研发 HTML、PPT、文档、表格与 PDF 交付",
+      "path": "skills/packages/03_研发汇报与文档生成",
+      "skills": [
+        "doc-coauthoring",
+        "docx",
+        "experiment-record-boss-report",
+        "image-svg-pptx-pro",
+        "ivd-html-rd-report",
+        "microsoft-todo-from-chat",
+        "obsidian-molecular-ppt-report",
+        "pdf",
+        "pptx",
+        "xlsx"
+      ]
+    },
+    {
+      "name": "04_Skill治理与Agent工作台",
+      "title": "纠偏日志、Skill 迭代、路由诊断与研发 AI 培训",
+      "path": "skills/packages/04_Skill治理与Agent工作台",
+      "skills": [
+        "ai-correction-journal",
+        "ai-learning-for-rd-and-medical-teams",
+        "skill-iteration-and-update",
+        "skilltopo-router"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "item": "原始实验数据、内部附件、绝对路径、内部链接",
+      "reason": "公开版脱敏边界"
+    },
+    {
+      "item": "CLSI EP 原文、PDF 和大段摘录",
+      "reason": "受控资料与版权边界"
+    },
+    {
+      "item": "marginnote-obsidian-database-builder",
+      "reason": "按用户要求不在公开仓库呈现"
+    }
+  ]
+}

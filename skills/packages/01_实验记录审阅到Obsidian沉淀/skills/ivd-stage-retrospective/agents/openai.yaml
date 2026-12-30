@@ -1,0 +1,4 @@
+interface:
+  display_name: "IVD阶段复盘"
+  short_description: "对话式引导资料收集并建立可追溯的IVD研发阶段复盘证据链"
+  default_prompt: "Use $ivd-stage-retrospective to map evidence before preparing an IVD R&D stage retrospective."

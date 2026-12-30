@@ -1,0 +1,11 @@
+{
+  "name": "04_Skill治理与Agent工作台",
+  "title": "纠偏日志、Skill 迭代、路由诊断与研发 AI 培训",
+  "path": "skills/packages/04_Skill治理与Agent工作台",
+  "skills": [
+    "ai-correction-journal",
+    "skill-iteration-and-update",
+    "skilltopo-router",
+    "ai-learning-for-rd-and-medical-teams"
+  ]
+}

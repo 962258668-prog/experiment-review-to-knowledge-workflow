@@ -1,0 +1,5 @@
+id,source_ids,status,reason
+A,A|B,ready,
+C,C,pending,缺来源
+D,D,ready,
+E,E,ready,

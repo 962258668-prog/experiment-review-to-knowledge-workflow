@@ -1,0 +1,7 @@
+interface:
+  display_name: "实验记录老板汇报"
+  short_description: "IVD研发推进复盘HTML报告生成"
+  default_prompt: "Use $experiment-record-boss-report to create an IVD R&D boss-facing HTML progress review from experiment records and Gantt links."
+
+policy:
+  allow_implicit_invocation: false

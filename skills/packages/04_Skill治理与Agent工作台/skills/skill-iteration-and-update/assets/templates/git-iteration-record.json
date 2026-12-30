@@ -1,0 +1,22 @@
+{
+  "schema": "skill-local-git-record-v1",
+  "batch_id": "",
+  "recorded_at": "",
+  "target_skill": "",
+  "source_key": "",
+  "mode": "update",
+  "reason": "",
+  "source_directory": "",
+  "deployment_directory": "",
+  "target_version": null,
+  "files": [],
+  "companion_assets": [],
+  "authorization": {"scope": "", "source": "", "scheme_confirmation": null, "diff_confirmation": null},
+  "validation": {"checks": [], "release_ready": false, "limitations": []},
+  "deployment_status": "not_deployed",
+  "repositories": [
+    {"root": "", "branch": "", "baseline_commit": null, "commit": null, "git_status": "pending", "reason": ""}
+  ],
+  "dependencies": [],
+  "change_log": ""
+}

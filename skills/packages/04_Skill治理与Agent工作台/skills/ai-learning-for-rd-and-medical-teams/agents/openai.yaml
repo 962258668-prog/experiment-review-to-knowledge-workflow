@@ -1,0 +1,4 @@
+interface:
+  display_name: "面向研发与医学中心的 AI 学习"
+  short_description: "用七阶段岗位课程学习 AI 操作、证据核验、技能迭代与工作流自动化"
+  default_prompt: "请使用 $ai-learning-for-rd-and-medical-teams 从适合我岗位的小课开始教学。"

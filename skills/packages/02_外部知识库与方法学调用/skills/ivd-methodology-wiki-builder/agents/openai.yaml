@@ -1,0 +1,4 @@
+interface:
+  display_name: "IVD 方法学 Wiki 建库"
+  short_description: "按原文逐节整理 IVD 方法学资料并构建可追溯的 Obsidian Wiki 知识库"
+  default_prompt: "使用 $ivd-methodology-wiki-builder 按统一标题与层级模板将指定方法学文件逐章整理为学习笔记和知识卡，核对覆盖、来源定位与链接后，逐份自检并汇总例外。"

@@ -1,0 +1,6 @@
+interface:
+  display_name: "技能迭代和更新"
+  short_description: "通过确认、暂存和验证迭代技能，并管理本地Git版本与目录日志"
+  default_prompt: "使用 $skill-iteration-and-update 通过对话创建或受控迭代一个 Skill。"
+policy:
+  allow_implicit_invocation: true

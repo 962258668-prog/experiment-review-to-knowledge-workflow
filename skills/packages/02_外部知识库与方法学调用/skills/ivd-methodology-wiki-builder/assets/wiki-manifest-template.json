@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "standard": {
+    "code": "STD01",
+    "title": "标准真实标题",
+    "edition": "以封面确认的版次"
+  },
+  "sources": [
+    {
+      "id": "STD01-S01",
+      "title": "标准正文",
+      "path": "标准原文.pdf",
+      "pdf_index": "标准PDF索引.json"
+    }
+  ],
+  "parts": [
+    {
+      "id": "STD01-CH01",
+      "kind": "chapter",
+      "number": 1,
+      "title": "原文章名",
+      "tags": [
+        "适用范围"
+      ],
+      "intro": [
+        {
+          "text": "本章回答的问题与适用范围。"
+        }
+      ],
+      "sections": [
+        {
+          "key": "scope",
+          "level": 2,
+          "number": "1.1",
+          "title": "适用范围",
+          "locator": {
+            "source_id": "STD01-S01",
+            "printed": "1",
+            "pdf": [
+              11
+            ],
+            "section": "§1.1"
+          },
+          "blocks": [
+            {
+              "text": "解释该节的实质性内容及限制。"
+            },
+            {
+              "steps": [
+                "先确认适用条件。",
+                "再说明判断依据。"
+              ]
+            },
+            {
+              "table": {
+                "columns": [
+                  "对象",
+                  "含义"
+                ],
+                "rows": [
+                  [
+                    "例示条目",
+                    "替换为已核对内容"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "key": "table1",
+          "label": "表 1",
+          "locator": {
+            "source_id": "STD01-S01",
+            "printed": "1",
+            "pdf": [
+              11
+            ],
+            "section": "§1.1"
+          },
+          "section": "scope",
+          "presentation": {
+            "mode": "redrawn",
+            "reason": "用中文表格呈现比较项目和适用条件。"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "STD01-C1-01",
+          "type": "concept",
+          "title": "适用范围怎样判断",
+          "section": "scope",
+          "locator": {
+            "source_id": "STD01-S01",
+            "printed": "1",
+            "pdf": [
+              11
+            ],
+            "section": "§1.1"
+          },
+          "blocks": [
+            {
+              "text": "完整呈现本卡聚焦问题所需的定义、条件、步骤、结果、例外和解释。"
+            }
+          ],
+          "usage": {
+            "scenarios": [
+              "说明读者在什么问题或工作情境下使用本卡。"
+            ],
+            "method": [
+              "说明必要输入、前提或判定对象。",
+              "按顺序说明操作、计算或判读方法。",
+              "说明结果解释、适用边界和下一步。"
+            ]
+          },
+          "source_images": [
+            {
+              "asset": "原文页面或图表.png",
+              "locator": {
+                "source_id": "STD01-S01",
+                "printed": "1",
+                "pdf": [
+                  11
+                ],
+                "section": "§1.1"
+              },
+              "caption": "中文图题，说明原图对象",
+              "explanation": "翻译图中文字与标注，并说明该图怎样支持本卡的理解或使用。"
+            }
+          ],
+          "tags": [
+            "适用范围"
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "steps": [
+            "能否说明本节适用条件？"
+          ]
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "assets": [
+    "原文页面或图表.png"
+  ]
+}

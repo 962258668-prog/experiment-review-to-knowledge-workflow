@@ -1,0 +1,4 @@
+interface:
+  display_name: "IVD�з�HTML�㱨"
+  short_description: "Χ��ʵ���о�·�ߡ��ؼ����������Ŀ����ˣ�������׷�ݵ�HTML�з��㱨"
+  default_prompt: "ʹ�� $ivd-html-rd-report�������Ķ����ṩ�����ϣ���������SVG·����ͼ���ؼ����ݼ���Դ���ӵ�HTML�з��㱨��"

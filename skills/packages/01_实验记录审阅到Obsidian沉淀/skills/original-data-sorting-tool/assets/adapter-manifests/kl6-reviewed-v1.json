@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "policy": "rules-drive-behavior-reviewed-pair-validates-layout",
+  "raw": "${INPUT_DIR}/raw-workbook.xlsx",
+  "reviewed_template": "${INPUT_DIR}/reviewed-workbook.xlsx",
+  "adapter_count": 1,
+  "total_records": 0,
+  "adapters": [
+    {
+      "adapter_id": "generic-table",
+      "raw_sheet": "原始数据",
+      "sort_sheet": "排序结果",
+      "import_sheet": "导入表",
+      "family": "simple_sample_table",
+      "calculation_mode": "x_to_y",
+      "rule_ids": [
+        "example-rule"
+      ],
+      "source_layout_signature": "<由实际输入计算>",
+      "record_count": 0,
+      "ambiguous_value_rows_resolved": 0,
+      "mapping": [],
+      "rule_validation": {
+        "status": "template",
+        "rule_ids": [
+          "example-rule"
+        ],
+        "record_count": 0,
+        "errors": [],
+        "warnings": [
+          "公开模板不含实验数据，请在受控目录中生成实际映射"
+        ]
+      }
+    }
+  ]
+}

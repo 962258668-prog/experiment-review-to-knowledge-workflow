@@ -1,0 +1,5 @@
+sample_id,timepoint,reading,unit
+S01,T1,10,AU
+S01,T2,12,AU
+S01,T3,14,AU
+S02,T1,20,AU

@@ -1,0 +1,17 @@
+{
+  "observation_id": "",
+  "target_skill": "",
+  "skill_version": "",
+  "task_summary": "",
+  "input_types": [],
+  "expected_result": "",
+  "actual_result": "",
+  "successful_behaviors": [],
+  "missed_cases": [],
+  "ambiguous_rules": [],
+  "manual_corrections": [],
+  "repeated_operations": [],
+  "unnecessary_context": [],
+  "validation_failures": [],
+  "user_feedback": []
+}

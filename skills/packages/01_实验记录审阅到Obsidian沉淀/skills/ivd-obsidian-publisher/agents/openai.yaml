@@ -1,0 +1,3 @@
+interface:
+  display_name: "IVD Obsidian 发布器"
+  short_description: "按明确授权发布已批准资产；复杂治理按需触发"
